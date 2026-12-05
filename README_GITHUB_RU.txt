@@ -16,5 +16,4 @@ Wrangler config name: giftguard-app
 Assets directory: .
 
 Не подключайте этот репозиторий к giftguard-api. Он предназначен только для существующего Worker giftguard-app.
-
 Запуск первой сборки GIFTGUARD Mini App.
